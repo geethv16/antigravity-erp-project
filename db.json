@@ -1,0 +1,42 @@
+{
+  "users": [
+    {
+      "id": "usr_w7n5wr1s7",
+      "name": "Verification Engineer",
+      "email": "verify.lbxvg@nexus-erp.com",
+      "password": "$2a$10$8yor.Hs930Vgf6Z/ZmrNIOB9Xn1UUHWm07U4y4McoARjN5HGZ5KCe",
+      "apiKey": "",
+      "subscription": {
+        "status": "inactive",
+        "plan": "Free Trial",
+        "billingCycle": "monthly",
+        "expiresAt": "2026-06-09T13:14:24.916Z"
+      },
+      "balance": 0,
+      "apiLimit": 1000,
+      "apiUsage": 0,
+      "createdAt": "2026-05-26T13:14:24.919Z"
+    },
+    {
+      "id": "usr_xz1yqanah",
+      "name": "Verification Engineer",
+      "email": "verify.9um8u@nexus-erp.com",
+      "password": "$2a$10$VXte3Vp4VgT6LLKKSD7HAuuEZtlfwiMHsQHqvTdftLMeEh24HYGpi",
+      "apiKey": "",
+      "subscription": {
+        "status": "inactive",
+        "plan": "Free Trial",
+        "billingCycle": "monthly",
+        "expiresAt": "2026-06-09T13:14:35.497Z"
+      },
+      "balance": 0,
+      "apiLimit": 1000,
+      "apiUsage": 0,
+      "createdAt": "2026-05-26T13:14:35.499Z"
+    }
+  ],
+  "tickets": [],
+  "chatSessions": {},
+  "invoices": [],
+  "apiLogs": {}
+}
